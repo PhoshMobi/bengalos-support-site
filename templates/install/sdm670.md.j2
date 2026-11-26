@@ -1,0 +1,80 @@
+{% set model = device.display_name %}
+{% set codename = device.codename %}
+# Install BengalOS on {{ model }}
+
+{% include "partials/maintenance.md" %}
+
+## Before you begin
+
+- Confirm that the phone is the **{{ model }}** (`{{ codename }}`).
+- Make sure Android is the latest version (*{{ config.android.latest.version }}*).
+- Back up anything you need to keep. Flashing the BengalOS image to
+  `userdata` replaces the contents of that partition.
+- Install `fastboot` on the computer. On Debian based distributions this can be done via:
+
+  ```sh
+  sudo apt install fastboot
+  ```
+
+## 1. Enable developer mode
+
+In order to flash BengalOS you need to enable develper mode for your
+device.
+
+{% if 'developer_mode' in config.android %}
+
+{{ config.android.developer_mode }}
+
+{% else %}
+
+> [!IMPORTANT]
+> Please help us to complete these instructions by providing the information
+> on how to enter developer mode
+
+{% endif %}
+
+## 2. Flash U-Boot
+
+Enter fastboot mode by
+
+{{ config.android.fastboot_mode }}
+
+{% if config.bengalos.uboot.flavor == 'tauchgang' %}
+
+Download {{ config.bengalos.uboot.image }} from [Tauchgang U-Boot
+artifacts]({{ config.tauchgang_url }}), then flash it to slot a:
+
+```sh
+fastboot flash boot_a {{ config.bengalos.uboot.image }}
+```
+
+{% else %}
+
+<!-- Unknown uboot variant -->
+
+{% endif %}
+
+## 2. Flash the OS Image
+
+Download the latest BengalOS image and flash it to the userdata partition:
+
+```sh
+wget {{ config.sdm670_image_url }}
+unxz latest.img.xz
+fastboot flash userdata latest.img
+fastboot erase dtbo
+```
+
+## 3. Reboot into BengalOS
+
+To sync all data to the partitions and reboot into your newly flashed operating system run
+
+```sh
+fastboot reboot
+```
+
+Once BengalOS has booted, continue with the [first-boot guide](../firstboot.md).
+
+## Troubleshooting and known issues
+
+Consult the [open SDM670 device issues]({{ config.bengalos.issues_url }}) for current known issues.

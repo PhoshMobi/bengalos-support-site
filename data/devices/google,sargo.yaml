@@ -1,0 +1,26 @@
+id: google,sargo
+manufacturer: Google
+model: Pixel 3a
+codename: sargo
+
+hardware:
+  architecture: arm64
+  soc: Qualcomm Snapdragon 670 (SDM670)
+
+bengalos:
+  recipe: sdm670
+  issues_url: "https://salsa.debian.org/BengalOS-team/bengalos-recipes/-/work_items?label_name%5B%5D=device%3Asdm670"
+  uboot:
+    image: u-boot-google-sargo.img
+    flavor: tauchgang
+  maintainers: 1
+
+android:
+  latest:
+    version: Android 12L
+    reference: https://en.wikipedia.org/wiki/Pixel_3a
+  # developer_mode:
+  # TODO: Add instructions on how to enter developer mode
+  fastboot_mode: |
+    - Power off the device
+    - Press `Volume down` + `Power`

@@ -1,0 +1,29 @@
+id: shift,axolotl
+manufacturer: SHIFT
+model: SHIFT6mq
+codename: axolotl
+
+hardware:
+  architecture: arm64
+  soc: Qualcomm Snapdragon 845 (SDM845)
+
+bengalos:
+  recipe: sdm845
+  issues_url: "https://salsa.debian.org/BengalOS-team/bengalos-recipes/-/work_items?label_name%5B%5D=device%3Asdm845"
+  uboot:
+    image: u-boot-shift-axolotl.img
+    flavor: tauchgang
+  maintainers: 1
+  warning: |
+   > [!WARNING]
+   > Flashing BengalOS requires an ABL update this device. Without this update, `Power` + `Volume Down` can no longer enter fastboot. Fastboot through Recovery (`Power` + `Volume Up`) remains available and the update can thus be performed at a later point via `fwupd`.
+
+android:
+  latest:
+    version: Android 13
+    reference: https://www.shift.eco/shift6mq-status/
+  # developer_mode:
+  # TODO: Add instructions on how to enter developer mode
+  fastboot_mode: |
+    - Power off the device
+    - Press `Volume up` + `Power`
