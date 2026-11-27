@@ -6,6 +6,9 @@ icon: material/cellphone-arrow-down
 
 <div class="grid cards" markdown>
 
+:material-cellphone-cog:{ .lg .middle } Install __BengalOS__ on a [Google Pixel 3](install/pixel3.md)
+{ .card }
+
 :material-cellphone-cog:{ .lg .middle } Install __BengalOS__ on a [Google Pixel 3a](install/pixel3a.md)
 { .card }
 

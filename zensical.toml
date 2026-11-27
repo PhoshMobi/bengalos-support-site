@@ -163,6 +163,7 @@ cache = true
 module_name = "install_guide"
 include_yaml = {
   oneplus6 = "data/devices/oneplus,enchilada.yaml",
+  pixel3 = "data/devices/google,blueline.yaml",
   pixel3a = "data/devices/google,sargo.yaml",
   shift6mq = "data/devices/shift,axolotl.yaml",
 }

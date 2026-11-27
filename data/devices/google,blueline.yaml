@@ -1,0 +1,23 @@
+id: google,blueline
+manufacturer: Google
+model: Pixel 3
+codename: blueline
+
+hardware:
+  architecture: arm64
+  soc: Qualcomm Snapdragon 685 (SDM845)
+
+bengalos:
+  recipe: sdm845
+  issues_url: "https://salsa.debian.org/BengalOS-team/bengalos-recipes/-/work_items?label_name%5B%5D=device%3Asdm845"  
+  uboot:
+    image: u-boot-google-blueline.img
+    flavor: unknown
+  maintainers: 1    
+
+android:
+  latest:
+    version: Android 12
+    reference: https://en.wikipedia.org/wiki/Pixel_3
+  # developer_mode:
+  # TODO: Add instructions on how to enter developer mode
