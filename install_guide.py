@@ -32,6 +32,7 @@ def define_env(env: Any) -> None:
         config = {
             "updated_abl_via_lvfs": False,
             "tauchgang_url": "https://gitlab.nura.eco/tauchgang/u-boot/-/artifacts",
+            "amd64_image_url": "https://bengalos.phosh.mobi/images/roaming/x86-64/qemu/latest.qcow2.xz",
             "sdm670_image_url": "https://bengalos.phosh.mobi/images/roaming/arm64/sdm670/latest.img.xz",
             "sdm845_image_url": "https://bengalos.phosh.mobi/images/roaming/arm64/sdm845/latest.img.xz",
         }

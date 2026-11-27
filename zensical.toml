@@ -166,6 +166,8 @@ include_yaml = {
   pixel3 = "data/devices/google,blueline.yaml",
   pixel3a = "data/devices/google,sargo.yaml",
   shift6mq = "data/devices/shift,axolotl.yaml",
+  # Virtual machine images
+  vm = "data/devices/vm.yaml",
 }
 on_error_fail = true
 on_undefined = "strict"

@@ -18,6 +18,9 @@ icon: material/cellphone-arrow-down
 :material-cellphone-cog:{ .lg .middle } Install __BengalOS__ on a [SHIFT6mq](install/shift6mq.md)
 { .card }
 
+:material-cellphone-cog:{ .lg .middle } Install __BengalOS__ in a [Virtual machine](install/vm.md)
+{ .card }
+
 </div>
 
 > [!TIP]
