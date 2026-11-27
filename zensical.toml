@@ -162,6 +162,7 @@ cache = true
 [project.plugins.macros]
 module_name = "install_guide"
 include_yaml = {
+  oneplus6 = "data/devices/oneplus,enchilada.yaml",
   pixel3a = "data/devices/google,sargo.yaml",
   shift6mq = "data/devices/shift,axolotl.yaml",
 }
