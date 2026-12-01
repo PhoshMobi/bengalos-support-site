@@ -1,0 +1,32 @@
+# Install BengalOS in a Virtual Machine
+
+Using a virtual machine is a good way to try out BengalOS:
+
+## Before you begin
+
+In order to flash BengalOS you need to install the necessary software
+to run the virtual machine. On a Debian based system you can use
+QEMU and libvirt:
+
+```sh
+sudo apt install virt-install libvirt-daemon-system qemu-system-x86 wget unxz
+```
+
+## 1. Download and unpack the image
+
+First we download and unpack the Qcow2 image:
+
+```sh
+wget {{ config.amd64_image_url }}
+unxz latest.qcow2.xz
+```
+
+## 2. Running the VM image
+
+To run the VM image we Create and boot the virtual machine:
+
+```sh
+virt-install --connect qemu:///session --boot uefi,firmware.feature0.name=secure-boot,firmware.feature0.enabled=yes,firmware.feature1.name=enrolled-keys,firmware.feature1.enabled=no --vcpus 4 --memory 4096 --osinfo debiantesting -n bengalos --video qxl --import --disk latest.qcow2  --serial pty
+```
+
+The virtual machine should boot with secure boot enabled and greet you with the first-boot assistant.

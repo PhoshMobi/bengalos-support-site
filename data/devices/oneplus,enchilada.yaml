@@ -1,0 +1,23 @@
+id: oneplus,enchilada
+manufacturer: OnePlus
+model: 6
+codename: enchilada
+
+hardware:
+  architecture: arm64
+  soc: Qualcomm Snapdragon 845 (SDM845)
+
+bengalos:
+  recipe: sdm845
+  issues_url: "https://salsa.debian.org/BengalOS-team/bengalos-recipes/-/work_items?label_name%5B%5D=device%3Asdm845"
+  uboot:
+    image: u-boot-oneplus-enchilada.img
+    flavor: tauchgang
+  maintainers: 1
+
+android:
+  latest:
+    version: Android 11
+    reference: https://en.wikipedia.org/wiki/OnePlus_6
+  # developer_mode:
+  # TODO: Add instructions on how to enter developer mode

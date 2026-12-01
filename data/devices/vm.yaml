@@ -1,0 +1,11 @@
+id: vm,amd64
+manufacturer: Unknown
+model: Virtual Machine
+codename: vm
+
+hardware:
+  architecture: amd64
+
+bengalos:
+  recipe: vm
+  issues_url: "https://salsa.debian.org/BengalOS-team/bengalos-recipes/-/work_items?state=opened"
