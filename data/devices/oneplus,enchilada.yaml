@@ -19,5 +19,17 @@ android:
   latest:
     version: Android 11
     reference: https://en.wikipedia.org/wiki/OnePlus_6
-  # developer_mode:
-  # TODO: Add instructions on how to enter developer mode
+  developer_mode: |
+    In Android
+
+    - Open Settings and scroll to *About phone*.
+    - Tap *Build number* seven times quickly
+    - Go back to *Settings* → *System* → *Developer options* to view the menu.
+    - In Developer options, toggle on *Enable OEM unlocking*.
+  fastboot_mode: |
+    - Power off the device
+    - Press `Volume up` + `Power`
+    - Release power button as soon as you see the Fastboot screen,
+      then quickly release the volume button
+    - Connect the phone to your PC
+    - Run `fastboot oem unlock`
