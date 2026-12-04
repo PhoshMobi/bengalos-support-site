@@ -188,3 +188,14 @@ auto_caption = true
 
 # Meta information via .meta.yml:
 [project.plugins.meta]
+
+# Social media cards
+[project.plugins.social]
+cards_layout_dir = "layouts"
+cards_layout = "bengalos"
+cards_layout_options = {
+  background_color = "#212121",
+  color = "white",
+  font_family = "Cantarell",
+  logo = "layouts/bengalos.png",
+}
