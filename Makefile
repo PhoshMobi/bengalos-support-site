@@ -17,6 +17,9 @@ publish:
 	.venv/bin/zensical build --strict
 	rsync --delete -e ssh -rv  site/* $(REMOTE)
 
+linkcheck:
+	linkchecker --no-warnings http://localhost:8000
+
 images: $(SVG_IMAGES) $(FRAMED_IMAGES)
 
 docs/images/%.png: images/%.svg
