@@ -17,9 +17,11 @@ publish:
 	.venv/bin/zensical build --strict
 	rsync --delete -e ssh -rv  site/* $(REMOTE)
 
-check:
-	mypy *.py
+lint:
+	mdl -s .mdl.rb docs/
 
+check: lint
+	mypy *.py
 
 linkcheck:
 	linkchecker --no-warnings http://localhost:8000
