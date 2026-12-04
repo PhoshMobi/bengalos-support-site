@@ -172,3 +172,8 @@ include_yaml = {
 }
 on_error_fail = true
 on_undefined = "strict"
+
+[project.plugins.glightbox]
+enabled = true
+auto = true
+auto_caption = true
