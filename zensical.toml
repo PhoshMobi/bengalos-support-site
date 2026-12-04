@@ -99,12 +99,20 @@ icon = "fontawesome/brands/mastodon"
 link = "https://social.phosh.mobi/@phosh"
 
 [[project.extra.social]]
-icon = "fontawesome/brands/linkedin"
-link = "https://www.linkedin.com/company/phoshmobi/"
+icon = "simple/peertube"
+link = "https://peertube.debian.social/c/phosh/"
 
 [[project.extra.social]]
 icon = "fontawesome/brands/youtube"
 link = "https://youtube.com/@PhoshMobi"
+
+[[project.extra.social]]
+icon = "fontawesome/brands/bluesky"
+link = "https://bsky.app/profile/phosh.mob"
+
+[[project.extra.social]]
+icon = "fontawesome/brands/linkedin"
+link = "https://www.linkedin.com/company/phoshmobi/"
 
 [project.markdown_extensions]
 abbr = {}
