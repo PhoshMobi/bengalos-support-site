@@ -177,3 +177,6 @@ on_undefined = "strict"
 enabled = true
 auto = true
 auto_caption = true
+
+# Meta information via .meta.yml:
+[project.plugins.meta]
