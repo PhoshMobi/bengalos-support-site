@@ -5,6 +5,8 @@ SVG_IMAGES= \
 	$(NULL)
 
 FRAMED_IMAGES= \
+	docs/bengalos/images/framed-bazaar-curated.png \
+	docs/bengalos/images/framed-bazaar-install.png \
 	docs/bengalos/images/framed-first-boot.png \
 	docs/bengalos/images/framed-update-done.png \
 	$(NULL)

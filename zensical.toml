@@ -18,6 +18,7 @@ nav = [
   { "BengalOS" = [
       "bengalos/install.md",
       "bengalos/firstboot.md",
+      "bengalos/install-apps.md",
       "bengalos/updates.md",
     ]
   },
