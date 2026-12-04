@@ -17,6 +17,15 @@ publish:
 	.venv/bin/zensical build --strict
 	rsync --delete -e ssh -rv  site/* $(REMOTE)
 
+lint:
+	mdl -s .mdl.rb docs/
+
+check: lint
+	mypy *.py
+
+linkcheck:
+	linkchecker --no-warnings http://localhost:8000
+
 images: $(SVG_IMAGES) $(FRAMED_IMAGES)
 
 docs/images/%.png: images/%.svg

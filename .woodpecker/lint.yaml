@@ -1,0 +1,31 @@
+---
+when:
+  - event: push
+    branch: main
+  - event: pull_request
+
+variables:
+  - &image 'quay.io/phoshmobi/bengalos-support-site:v0.0.2026-12-04.1'
+
+steps:
+  - name: lint
+    image: *image
+    commands:
+      - make check
+  - name: linkcheck
+    image: *image
+    environment:
+      PORT: 8000
+      TIMEOUT: 20
+    commands:
+      - |
+        ln -sf /.venv
+        make &
+      # Wait for zensical start
+      - |
+        while ! nc -zvw3 127.0.0.1 $PORT; do
+          [ "$TIMEOUT" -gt 0 ] || exit 1;
+          sleep 3;
+          TIMEOUT=$((TIMEOUT-1));
+        done
+      - make linkcheck
