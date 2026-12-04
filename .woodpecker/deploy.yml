@@ -1,0 +1,28 @@
+---
+when:
+  - event: push
+    repo: Phosh/bengalos-support-site
+    branch: main 
+
+variables:
+  - &image 'quay.io/phoshmobi/bengalos-support-site:v0.0.2026-12-04.1'
+
+steps:
+  - name: deploy
+    image: *image
+    commands:
+      - ln -sf /.venv
+      - 'mkdir ~/.ssh/ && chmod 0700 ~/.ssh'
+      - 'echo "$DEPLOY_SSH_KEY" > ~/.ssh/id_ed25519 && chmod 0600 ~/.ssh/id_ed25519'
+      - 'echo "$DEPLOY_HOST_FINGERPRINT" > ~/.ssh/known_hosts'
+      - 'make "REMOTE=$DEPLOY_TARGET:" publish'
+    environment:
+      DEPLOY_SSH_KEY:
+        from_secret: deploy_ssh_key
+      DEPLOY_HOST_FINGERPRINT:
+        from_secret: deploy_host_fingerprint
+      DEPLOY_TARGET:
+        from_secret: deploy_target
+
+depends_on:
+  - lint
