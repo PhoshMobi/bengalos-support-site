@@ -202,3 +202,5 @@ cards_layout_options = {
 
 [project.plugins.redirects.redirect_maps]
 "phosh/index.md" = "phosh/noti.md"
+
+[project.plugins.mkdocs-video]
