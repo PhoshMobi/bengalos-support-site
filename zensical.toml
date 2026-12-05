@@ -13,6 +13,7 @@ nav = [
   { "Get started" = "index.md" },
   { "Phosh" = [
       "phosh/noti.md",
+      "phosh/troubleshooting.md",
     ]
   },
   { "BengalOS" = [
@@ -205,3 +206,6 @@ cards_layout_options = {
 "phosh/index.md" = "phosh/noti.md"
 
 [project.plugins.mkdocs-video]
+
+[[project.extra.bengalos]]
+peertube_instance = "https://peertube.debian.social"
