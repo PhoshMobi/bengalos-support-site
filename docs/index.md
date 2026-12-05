@@ -27,3 +27,17 @@ New to Phosh? See [getting started](https://phosh.mobi/gettingstarted).
 
 [Join us](https://matrix.to/#/#phosh:phosh.mobi) on Matrix or see
 [here](https://phosh.mobi/faq/#getting-in-touch) for other options.
+
+> [!NOTE]
+>
+> Help us improve this documentation!
+>
+> Found something missing, unclear, or outdated? Let us know by
+> [opening an issue][issues]. If you'd like to contribute directly,
+> we'd be happy to review [a merge request][pulls] with your
+> improvements.
+>
+> *Every contribution, small or big, makes Phosh easier to use for everyone*.
+
+[issues]: https://codeberg.org/Phosh/bengalos-support-site/issues/
+[pulls]: https://codeberg.org/Phosh/bengalos-support-site/pulls/
