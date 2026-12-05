@@ -1,6 +1,8 @@
 ---
 title: Installing applications
 icon: material/store
+tags:
+  - apps
 ---
 
 ![Bazaar Application Icon](../images/bazaar.svg){ align=left width="15%" }
