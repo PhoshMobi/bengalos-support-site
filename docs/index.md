@@ -12,7 +12,7 @@ interface
 
 :material-view-dashboard:{ .lg .middle } __Phosh__ is a graphical user
 interface for smartphones and other small form factors
-[:octicons-arrow-right-24: See tips and tricks](/phosh/noti/)
+[:octicons-arrow-right-24: See tips and tricks](/phosh/)
 { .card }
 
 </div>

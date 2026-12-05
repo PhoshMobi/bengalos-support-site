@@ -199,3 +199,6 @@ cards_layout_options = {
   font_family = "Cantarell",
   logo = "layouts/bengalos.png",
 }
+
+[project.plugins.redirects.redirect_maps]
+"phosh/index.md" = "phosh/noti.md"
