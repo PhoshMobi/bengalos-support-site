@@ -13,6 +13,7 @@ nav = [
   { "Get started" = "index.md" },
   { "Phosh" = [
       "phosh/noti.md",
+      "phosh/troubleshooting.md",
     ]
   },
   { "BengalOS" = [
@@ -20,6 +21,7 @@ nav = [
       "bengalos/firstboot.md",
       "bengalos/install-apps.md",
       "bengalos/updates.md",
+      "bengalos/troubleshooting.md",
     ]
   },
   { "Donate" = "https://ev.phosh.mobi/donate/" },
@@ -28,7 +30,7 @@ nav = [
 # extra_css = ["stylesheets/extra.css"]
 # extra_javascript = ["javascripts/extra.js"]
 
-watch = ['templates']
+watch = ['bengalos_macros.py', 'templates']
 
 [project.theme]
 # variant = "classic"
@@ -169,7 +171,7 @@ links = true
 cache = true
 
 [project.plugins.macros]
-module_name = "install_guide"
+module_name = "bengalos_macros"
 include_yaml = {
   oneplus6 = "data/devices/oneplus,enchilada.yaml",
   pixel3 = "data/devices/google,blueline.yaml",
@@ -199,3 +201,11 @@ cards_layout_options = {
   font_family = "Cantarell",
   logo = "layouts/bengalos.png",
 }
+
+[project.plugins.redirects.redirect_maps]
+"phosh/index.md" = "phosh/noti.md"
+
+[project.plugins.mkdocs-video]
+
+[[project.extra.bengalos]]
+peertube_instance = "https://peertube.debian.social"
