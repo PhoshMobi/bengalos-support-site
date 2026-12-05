@@ -20,7 +20,7 @@ publish:
 	rsync --delete -e ssh -rv  site/* $(REMOTE)
 
 lint:
-	mdl -s .mdl.rb docs/
+	mdl --ignore-front-matter -s .mdl.rb docs/
 
 check: lint
 	mypy *.py
