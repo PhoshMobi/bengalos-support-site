@@ -21,6 +21,7 @@ publish:
 
 lint:
 	mdl --ignore-front-matter -s .mdl.rb docs/
+	mdl -r ~MD041,~MD046 -s .mdl.rb includes/
 
 check: lint
 	mypy *.py
