@@ -21,8 +21,6 @@ interface for smartphones and other small form factors
 
 New to Phosh? See [getting started](https://phosh.mobi/gettingstarted).
 
-[phosh]: https://phosh.mobi/
-
 ## Get in touch
 
 [Join us](https://matrix.to/#/#phosh:phosh.mobi) on Matrix or see
@@ -41,3 +39,4 @@ New to Phosh? See [getting started](https://phosh.mobi/gettingstarted).
 
 [issues]: https://codeberg.org/Phosh/bengalos-support-site/issues/
 [pulls]: https://codeberg.org/Phosh/bengalos-support-site/pulls/
+[phosh]: https://phosh.mobi/
