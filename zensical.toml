@@ -20,6 +20,7 @@ nav = [
       "bengalos/firstboot.md",
       "bengalos/install-apps.md",
       "bengalos/updates.md",
+      "bengalos/troubleshooting.md",
     ]
   },
   { "Donate" = "https://ev.phosh.mobi/donate/" },
