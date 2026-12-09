@@ -2,8 +2,7 @@
 site_url = "https://support.phosh.mobi/"
 site_name = "Phosh & BengalOS Support"
 site_description = "Phosh and BengalOS Support Information"
-
-copyright = "Copyright &copy; 2026 Phosh.mobi e.V."
+copyright = "Copyright &copy; 2026 Phosh.mobi e.V. · Licensed under CC BY-SA 4.0"
 
 repo_url = "https://codeberg.org/phosh/bengalos-support-site"
 repo_name = "phosh/bengalos-support-site"
