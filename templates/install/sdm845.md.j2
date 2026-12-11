@@ -23,7 +23,7 @@
 
 ## 1. Enable developer mode
 
-In order to flash BengalOS you need to enable develper mode for your
+In order to flash BengalOS you need to enable developer mode for your
 device.
 
 {% if 'developer_mode' in config.android %}
@@ -71,7 +71,7 @@ fastboot flash boot_a {{ config.bengalos.uboot.image }}
 
 {% endif %}
 
-## 2. Flash the OS Image
+## 3. Flash the OS Image
 
 Download the latest BengalOS image and flash it to the userdata partition:
 
@@ -82,7 +82,7 @@ fastboot flash userdata latest.img
 fastboot erase dtbo
 ```
 
-## 3. Reboot into BengalOS
+## 4. Reboot into BengalOS
 
 To sync all data to the partitions and reboot into your newly flashed operating system run
 
