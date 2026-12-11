@@ -52,7 +52,7 @@ fastboot flash boot_a {{ config.bengalos.uboot.image }}
 
 {% endif %}
 
-## 2. Flash the OS Image
+## 3. Flash the OS Image
 
 Download the latest BengalOS image and flash it to the userdata partition:
 
@@ -63,7 +63,7 @@ fastboot flash userdata latest.img
 fastboot erase dtbo
 ```
 
-## 3. Reboot into BengalOS
+## 4. Reboot into BengalOS
 
 To sync all data to the partitions and reboot into your newly flashed operating system run
 
