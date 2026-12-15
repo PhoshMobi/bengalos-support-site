@@ -11,7 +11,7 @@ steps:
   - name: deploy
     image: *image
     commands:
-      - ln -sf /.venv
+      - . /.venv/bin/activate
       - 'mkdir ~/.ssh/ && chmod 0700 ~/.ssh'
       - 'echo "$DEPLOY_SSH_KEY" > ~/.ssh/id_ed25519 && chmod 0600 ~/.ssh/id_ed25519'
       - 'echo "$DEPLOY_HOST_FINGERPRINT" > ~/.ssh/known_hosts'
