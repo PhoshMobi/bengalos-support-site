@@ -11,6 +11,8 @@ steps:
   - name: lint
     image: *image
     commands:
+      - . /.venv/bin/activate
+      - make setup_dev
       - make check
   - name: linkcheck
     image: *image
@@ -19,7 +21,8 @@ steps:
       TIMEOUT: 20
     commands:
       - |
-        ln -sf /.venv
+        . /.venv/bin/activate
+        make setup
         make &
       # Wait for zensical start
       - |

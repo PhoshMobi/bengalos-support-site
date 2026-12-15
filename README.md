@@ -2,11 +2,11 @@
 
 To setup the development environment use:
 
-```
-sudo apt install mypy python3
-python3 -m venv .venv
-source .venv/bin/activate
-pip install -r requirements.txt
+
+```sh
+sudo apt install python3
+# create .venv/ from requirements.txt and requirements-dev.txt
+make setup_dev
 ```
 
 See Zensical's [getting started](https://zensical.org/docs/get-started/)
@@ -16,6 +16,6 @@ for more details.
 
 To test locally while making changes use
 
-```
+```sh
 make
 ```
