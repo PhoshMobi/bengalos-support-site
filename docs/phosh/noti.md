@@ -36,13 +36,12 @@ For example if in Full mode, the user toggles on DND, then the
 profiles automatically changes to quiet, and when turning DND off, the
 profile reverts back to Full.
 
-DND mode is indicated by a red indicator on the feedback profile
+DND mode is indicated by a circle with a dash: ⊝ on the feedback profile
 status icon.
 
 ### Notification Indicators ###
 
 When there is a notification in the notification area, a solid circle
-indicator is shown in the feedback profile status icon. An empty tray
-is indicated by a dash (-) or no circle indicator in the status icon.
+indicator: ● is shown in the feedback profile status icon. In DND mode, notifications present in the tray are not indicated, and the DND indicator persists regardless of any notifications.
 
 ![Notification indicator](/images/PhoshFeedbackIcons.png)
