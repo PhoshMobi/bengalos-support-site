@@ -36,7 +36,7 @@ on your device as each update gets a new version number.
 When the previous version is also showing the odd behaviour,
 it might be necessary to install a even older versions from the console.
 Use `updatectl list host` to shows what is available and
-`updatectl update host@<VERSION>` to install.
+`run0 updatectl update host@<VERSION>` to install.
 
 ## My Photos are all blurry
 
