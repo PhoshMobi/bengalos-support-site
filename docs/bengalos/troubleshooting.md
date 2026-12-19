@@ -21,9 +21,9 @@ update.
 ## My device behaves oddly after an update
 
 If you device boots after an update but otherwise behaves oddly you
-can go back to the old version of the operating system for the time
-being. To do that, reboot your device from the power menu and when
-below screen select the *older* entry.
+can go back to the previous version of the operating system for the time
+being. To do that, reboot your device from the power menu and when the
+below screen appears, select the *older* entry.
 
 <figure markdown="span">
 ![Boot menu](images/troubleshooting/boot-menu.png)
@@ -32,6 +32,11 @@ below screen select the *older* entry.
 In above's example the older entry is *0.26.1128.1* while the
 current entry is *0.26.1130.1*. The version numbers might differ
 on your device as each update gets a new version number.
+
+When the previous version is also showing the odd behaviour,
+it might be necessary to install a even older versions from the console.
+Use `updatectl list host` to shows what is available and
+`run0 updatectl update host@<VERSION>` to install.
 
 ## My Photos are all blurry
 
